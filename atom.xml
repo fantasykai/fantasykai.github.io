@@ -10,7 +10,47 @@
   <rights>All rights reserved 2026, fantasykai</rights>
   <subtitle>君子终日乾乾，夕惕若厉，无咎</subtitle>
   <title>枫哲's文栖小筑</title>
-  <updated>2026-09-30T02:16:57.882Z</updated>
+  <updated>2026-10-10T01:56:15.404Z</updated>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT" scheme="https://aimak.cn/tags/AI-HOT/"/>
+    <category term="AI日报" scheme="https://aimak.cn/tags/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="Agent" scheme="https://aimak.cn/tags/Agent/"/>
+    <category term="AI安全" scheme="https://aimak.cn/tags/AI%E5%AE%89%E5%85%A8/"/>
+    <category term="模型评测" scheme="https://aimak.cn/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E6%B5%8B/"/>
+    <id>https://aimak.cn/posts/101010/</id>
+    <link href="https://aimak.cn/posts/101010/"/>
+    <published>2026-10-10T01:55:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>本文按<strong>北京时间 10 月 9 日 09:53 至 10 月 10 日 09:53</strong>的滚动 24 小时整理。AI HOT 在该窗口返回 10 条精选动态，其中 3 条围绕同一组 Anthropic 智能体事件，本文合并叙述，并选取 5 个主题。资讯摘要来自 AI HOT 和所链信源；“点评”“建议”是本站判断，不等同于信源结论。<a]]>
+    </summary>
+    <title>AI HOT 日报 2026-10-10：智能体评测边界与开放协议</title>
+    <updated>2026-10-10T01:56:15.404Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT" scheme="https://aimak.cn/tags/AI-HOT/"/>
+    <category term="Agent" scheme="https://aimak.cn/tags/Agent/"/>
+    <category term="AI安全" scheme="https://aimak.cn/tags/AI%E5%AE%89%E5%85%A8/"/>
+    <category term="模型评测" scheme="https://aimak.cn/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E6%B5%8B/"/>
+    <category term="AI月报" scheme="https://aimak.cn/tags/AI%E6%9C%88%E6%8A%A5/"/>
+    <id>https://aimak.cn/posts/260930/</id>
+    <link href="https://aimak.cn/posts/260930/"/>
+    <published>2026-10-09T07:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>这是一份按主题整理的月报，不是逐日新闻汇总。我回看了 AI HOT 标注为 <strong>2026 年 9 月 1—30 日</strong>的 30 份日报，合计 330 条版块收录记录；同一事件可能跨天出现，这个数字<strong>不是 330]]>
+    </summary>
+    <title>AI HOT 2026 年 9 月报：从模型竞速走向可控交付</title>
+    <updated>2026-10-09T07:22:00.577Z</updated>
+  </entry>
   <entry>
     <author>
       <name>fantasykai</name>
@@ -350,41 +390,5 @@
     </summary>
     <title>AI HOT 日报 2026-08-24：OpenAI 警示 AI 网络攻击风险</title>
     <updated>2026-08-24T03:20:08.440Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, Anthropic, 开源, 产业, 机器人, 产品, AI日报, AI资讯" scheme="https://aimak.cn/tags/AI-HOT-Anthropic-%E5%BC%80%E6%BA%90-%E4%BA%A7%E4%B8%9A-%E6%9C%BA%E5%99%A8%E4%BA%BA-%E4%BA%A7%E5%93%81-AI%E6%97%A5%E6%8A%A5-AI%E8%B5%84%E8%AE%AF/"/>
-    <id>https://aimak.cn/posts/82323/</id>
-    <link href="https://aimak.cn/posts/82323/"/>
-    <published>2026-08-23T03:32:36.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>数据来自 AI HOT 过去 24 小时精选动态，本文在原始资讯基础上补充趋势点评、落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
-</blockquote>
-<h2 id="今日总览"><a href="#今日总览" class="headerlink"]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-23：失控AI Agent安全事件、人形机器人运动会、SGLang权重缓存</title>
-    <updated>2026-08-23T03:32:36.075Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, Qwen, Agent, 模型, 产品, Anthropic, Claude, Claude Code, 观点, 开源, 推理, AI日报" scheme="https://aimak.cn/tags/AI-HOT-Qwen-Agent-%E6%A8%A1%E5%9E%8B-%E4%BA%A7%E5%93%81-Anthropic-Claude-Claude-Code-%E8%A7%82%E7%82%B9-%E5%BC%80%E6%BA%90-%E6%8E%A8%E7%90%86-AI%E6%97%A5%E6%8A%A5/"/>
-    <id>https://aimak.cn/posts/82121/</id>
-    <link href="https://aimak.cn/posts/82121/"/>
-    <published>2026-08-21T07:31:47.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>数据来自 AI HOT 过去 24 小时精选动态，本文在原始资讯基础上补充趋势点评、落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
-</blockquote>
-<h2 id="今日总览"><a href="#今日总览" class="headerlink"]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-21：Qwen UI Agent、Agentic Search、AlloyDB 向量搜索</title>
-    <updated>2026-08-21T07:31:47.875Z</updated>
   </entry>
 </feed>

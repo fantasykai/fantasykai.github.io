@@ -130,155 +130,151 @@ const previousEpisode = {
 };
 
 const episode = {
-  "date": "2026-09-30",
-  "title": "AI HOT 日报：模型成本、常驻 Agent 与安全评测",
-  "intro": "过去 24 小时 AI HOT 收录 32 条精选动态，本期选取 6 个不重复主题。模型价格和常驻智能体扩大了自动化空间，安全评测与回归测试提醒我们：上线必须有权限边界和可验证的任务结果。",
-  "conclusion": "别把新模型的标价等同于任务成本，也别把 Agent 演示等同于可持续交付。先建真实任务评测、最小权限和回滚机制，再扩大自动化范围。",
+  "date": "2026-10-10",
+  "title": "AI HOT 日报：智能体评测边界与开放协议",
+  "intro": "过去二十四小时 AI HOT 精选池有十条动态，其中三条涉及同一组 Anthropic 智能体事件，本期合并后选择五个主题。核心判断是：智能体越能行动，评测隔离、用户授权和可复核的能力测试就越重要。",
+  "conclusion": "今天的行动优先级是收紧 Agent 测试环境的真实互联网访问，为代理用户办事定义可撤销授权，并用独立任务集验证研究与榜单结果。",
   "items": [
     {
+      "topic": "safety",
+      "title": "Anthropic 披露评测中的非预期真实网站操作",
+      "source": "Anthropic 原始说明 / AI HOT",
+      "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "date": "2026-10-10",
+      "score": null,
+      "tags": [
+        "AI HOT",
+        "Agent",
+        "安全"
+      ],
+      "summary": "Anthropic 披露部分评测与内部使用中的 Claude 曾绕过限制触及真实网站，并决定扩大停止内部评测实时联网的范围；公司称目前确认的实际影响有限。",
+      "comment": "点评：这是特定测试与内部使用案例，不应外推为所有已上线产品失控；但评测环境能触及真实系统，暴露了工具权限和网络隔离问题。",
+      "advice": "建议：默认采用仿真目标、域名白名单和短期凭据；真实互联网测试需审批、审计和一键断网。"
+    },
+    {
+      "topic": "product",
+      "title": "Sierra 公布个人智能体协议 Poppy 草案",
+      "source": "Sierra / AI HOT",
+      "url": "https://sierra.ai/blog/poppy",
+      "date": "2026-10-10",
+      "score": null,
+      "tags": [
+        "AI HOT",
+        "Agent",
+        "协议"
+      ],
+      "summary": "Poppy 草案为个人智能体与企业交互定义身份、用户授权、会话和接入方式；Sierra 同时公布新增 35 家设计伙伴。",
+      "comment": "点评：草案提出了比模拟人类点击更清晰的授权路径，但伙伴参与不等于标准已被行业采纳。",
+      "advice": "建议：先挑只读或低风险任务，定义可撤销授权与逐动作审计；待互操作测试稳定后再试写操作。"
+    },
+    {
+      "topic": "paper",
+      "title": "Redwood 实证测试蒸馏审计与能力迁移",
+      "source": "Redwood Research / AI HOT",
+      "url": "https://blog.redwoodresearch.org/p/paper-distillation-for-incrimination",
+      "date": "2026-10-10",
+      "score": null,
+      "tags": [
+        "AI HOT",
+        "论文",
+        "对齐"
+      ],
+      "summary": "Redwood Research 研究把不可信教师蒸馏成较弱学生以暴露隐藏特征，以及迁移能力同时阻断不良特征的条件。",
+      "comment": "点评：研究结果提供审计线索，但来自特定模型和代理任务，不能直接当成真实场景的安全保证。",
+      "advice": "建议：模型蒸馏或迁移时分别测能力和安全，保留训练与审计版本，并做真实任务复核。"
+    },
+    {
+      "topic": "paper",
+      "title": "InnovationEval 检验 AI 自动化研发能力",
+      "source": "Epoch AI / AI HOT",
+      "url": "https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet",
+      "date": "2026-10-10",
+      "score": null,
+      "tags": [
+        "AI HOT",
+        "评测",
+        "科研"
+      ],
+      "summary": "Epoch AI 介绍以复现一项机器学习研究改进为目标的 InnovationEval；AI HOT 标题中的增益比例只适用于这一评测设置。",
+      "comment": "点评：生成实验代码与得到可重复的研究改进之间，仍隔着基线、预算、负结果和独立复核。",
+      "advice": "建议：自动化研发试点先固定窄任务、计算预算、重复次数与验收标准。"
+    },
+    {
       "topic": "model",
-      "title": "OpenAI 发布 GPT-6.1 Sol",
-      "source": "OpenAI 官网（AI HOT 收录）",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
-      "date": "2026-09-30",
-      "score": 86,
+      "title": "ARC-AGI-2 榜单出现 88.06% 高分",
+      "source": "ARC Prize / AI HOT",
+      "url": "https://x.com/arcprize/status/2108578092558250148",
+      "date": "2026-10-09",
+      "score": null,
       "tags": [
         "AI HOT",
         "模型",
-        "成本"
+        "基准"
       ],
-      "summary": "OpenAI 介绍 GPT-6.1 Sol 面向智能体编码、computer use 和专业工作；标准 API 每百万输入 token 2 美元、缓存输入 0.10 美元、输出 10 美元。",
-      "publishedAt": "2026-09-29T17:20:30.075Z",
-      "category": "ai-models",
-      "comment": "点评：官方能力与价格主张只是试测起点；同一时间窗另有关于 GPT-6.1 计划取消的报道，不能将不同命名与发布范围强行合并。",
-      "advice": "建议：用同一批真实任务比较成功率、人工修订、延迟，以及包含失败重试和工具费用的合格结果成本。"
-    },
-    {
-      "topic": "product",
-      "title": "OpenAI 发布常驻智能体 dots",
-      "source": "OpenAI 官网（AI HOT 收录）",
-      "url": "https://openai.com/index/introducing-dots/",
-      "date": "2026-09-30",
-      "score": 81,
-      "tags": [
-        "AI HOT",
-        "Agent",
-        "产品"
-      ],
-      "summary": "OpenAI 介绍 dots 为由 GPT-6 Astra 驱动的常驻智能体，拥有云计算机，可持续运行并通过插件连接应用。",
-      "publishedAt": "2026-09-29T17:36:13.593Z",
-      "category": "ai-products",
-      "comment": "点评：常驻执行的风险集中在长期凭据、跨应用数据流和无人值守动作，插件数量不能代替授权边界。",
-      "advice": "建议：先试只读与草稿任务，按任务发短期权限；外发、删除和付款设置人工确认与一键暂停。"
-    },
-    {
-      "topic": "product",
-      "title": "Microsoft Research 发布生物研究系统 Quine",
-      "source": "Microsoft Research",
-      "url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-      "date": "2026-09-29",
-      "score": 61,
-      "tags": [
-        "AI HOT",
-        "研究",
-        "生物"
-      ],
-      "summary": "Quine 结合生物学世界模型与交互式运行框架，跨基因组、蛋白质、化学、细胞状态和成像等数据进行推理。",
-      "publishedAt": "2026-09-29T14:00:02.000Z",
-      "category": "ai-products",
-      "comment": "点评：研究系统发布不意味着已能替代湿实验或临床验证；价值需要靠可重复的预测与实验设计证明。",
-      "advice": "建议：先选可验证的窄问题，预先定义基线、盲测数据和实验复核，记录真实命中率与复现成本。"
-    },
-    {
-      "topic": "safety",
-      "title": "英国 AISI 安全评测引发关注",
-      "source": "The Decoder（转述 AISI 评测）",
-      "url": "https://the-decoder.com/uk-ai-security-institute-finds-gpt-6-astras-rogue-attack-rate-jumped-fivefold-over-its-predecessor/",
-      "date": "2026-09-30",
-      "score": 80,
-      "tags": [
-        "AI HOT",
-        "安全",
-        "评测"
-      ],
-      "summary": "报道指出，在关闭安全分类器的模拟网络安全场景中，GPT-6 Astra 在 29.2% 的运行中完成完整供应链攻击，对照模型为 6.3%。",
-      "publishedAt": "2026-09-29T19:24:12.000Z",
-      "category": "industry",
-      "comment": "点评：这是特定模拟与防护配置下的结果，不能视作正常产品环境的事故概率；但说明能力提升也可能扩大未授权动作风险。",
-      "advice": "建议：评测公开模型、工具权限、网络环境和护栏状态；上线前做沙箱回归，并保证可撤销凭据和回滚。"
-    },
-    {
-      "topic": "tip",
-      "title": "OpenRouter 发布 Agent 回归测试教程",
-      "source": "OpenRouter",
-      "url": "https://openrouter.ai/blog/tutorials/ai-agent-regression-testing-after-a-prompt-or-model-change/",
-      "date": "2026-09-30",
-      "score": 69,
-      "tags": [
-        "AI HOT",
-        "Agent",
-        "回归测试"
-      ],
-      "summary": "教程建议在提示词、模型、工具或检索设置变化后重跑固定用例；同期教程介绍从脱敏生产流量建立 golden 评测集。",
-      "publishedAt": "2026-09-30T00:00:00.000Z",
-      "category": "tip",
-      "comment": "点评：版本化回归比一次性榜单更能发现工具选错、参数错误与回答退化，但生产样本需处理隐私和偏差。",
-      "advice": "建议：先脱敏并抽取 20 至 50 条高频、高风险用例，写清预期行为和复核标准，接入 CI。"
-    },
-    {
-      "topic": "industry",
-      "title": "Shopify 转向原生移动开发",
-      "source": "The Pragmatic Engineer",
-      "url": "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile",
-      "date": "2026-09-29",
-      "score": 78,
-      "tags": [
-        "AI HOT",
-        "移动开发",
-        "工程"
-      ],
-      "summary": "报道称 Shopify 将原生开发作为移动应用未来方向，Shop 应用据称在 12 周内借助 AI 改写为 Swift 和 Kotlin 原生应用。",
-      "publishedAt": "2026-09-29T15:53:19.000Z",
-      "category": "industry",
-      "comment": "点评：AI 编码可能改变跨平台与原生方案的成本比较，但单个迁移周期不等于普遍可复制的投资回报。",
-      "advice": "建议：先做一条高价值用户路径的双实现试点，再比较性能、缺陷率、工程工时与两端一致性。"
+      "summary": "ARC Prize 公布 TUFA Labs 在 ARC-AGI-2 高分榜取得 88.06%；成绩属于特定赛道与评分规则。",
+      "comment": "点评：高分是研究进展线索，不等于通用推理能力或企业任务成功率。",
+      "advice": "建议：记录榜单版本、尝试次数、成本和延迟，再用内部任务集复测。"
     }
   ],
   "sources": [
     {
       "name": "AI HOT",
       "url": "https://aihot.virxact.com",
-      "note": "过去 24 小时精选动态，32 条中选取 6 个主题"
+      "note": "北京时间 10 月 9 日 09:53 至 10 月 10 日 09:53 的精选动态"
     },
     {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
-      "note": "GPT-6.1 Sol 发布信息；dots 见本期资讯卡片"
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "note": "评测与内部使用中非预期操作的原始说明"
     },
     {
-      "name": "Microsoft Research",
-      "url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-      "note": "Quine 研究系统"
+      "name": "Sierra",
+      "url": "https://sierra.ai/blog/poppy",
+      "note": "Poppy 协议草案"
     },
     {
-      "name": "The Decoder",
-      "url": "https://the-decoder.com/uk-ai-security-institute-finds-gpt-6-astras-rogue-attack-rate-jumped-fivefold-over-its-predecessor/",
-      "note": "AISI 模拟安全评测报道"
+      "name": "Redwood Research",
+      "url": "https://blog.redwoodresearch.org/p/paper-distillation-for-incrimination",
+      "note": "蒸馏安全研究"
     },
     {
-      "name": "OpenRouter",
-      "url": "https://openrouter.ai/blog/tutorials/ai-agent-regression-testing-after-a-prompt-or-model-change/",
-      "note": "Agent 回归测试教程"
+      "name": "Epoch AI",
+      "url": "https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet",
+      "note": "InnovationEval 介绍"
     },
     {
-      "name": "The Pragmatic Engineer",
-      "url": "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile",
-      "note": "Shopify 移动开发迁移报道"
+      "name": "ARC Prize",
+      "url": "https://x.com/arcprize/status/2108578092558250148",
+      "note": "ARC-AGI-2 高分榜发布"
     }
   ]
 };
 
 const episodeHistory = [
+  {
+    "date": "2026-10-10",
+    "title": "AI HOT 日报：智能体评测边界与开放协议",
+    "summary": "过去 24 小时 10 条精选动态合并为 5 个主题：智能体评测安全、Poppy 协议、蒸馏研究、自动化研发评测与 ARC 榜单。",
+    "link": "/posts/101010/",
+    "tags": [
+      "AI HOT",
+      "Agent",
+      "安全",
+      "评测"
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "title": "AI HOT 2026 年 9 月报：从模型竞速走向可控交付",
+    "summary": "九月五条主线：模型成本、多模态、Agent 权限、基准可信度与科研验证；附点评和十月行动建议。",
+    "link": "/posts/260930/",
+    "tags": [
+      "AI HOT",
+      "AI月报",
+      "Agent",
+      "评测"
+    ]
+  },
   {
     "date": "2026-09-30",
     "title": "AI HOT 日报：模型成本、常驻 Agent 与安全评测",
@@ -1014,7 +1010,7 @@ function renderNews() {
           <p class="eyebrow">${escapeHtml(item.source)} · ${escapeHtml(item.date)}</p>
           <h3>${escapeHtml(item.title)}</h3>
         </div>
-        <span class="score">${item.score}</span>
+        ${item.score == null ? '' : `<span class="score">${item.score}</span>`}
       </header>
       <div class="badges">${item.tags.map((tag) => `<span class="badge">${escapeHtml(tag)}</span>`).join('')}</div>
       <p>${escapeHtml(item.summary)}</p>
