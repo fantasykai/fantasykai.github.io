@@ -10,7 +10,53 @@
   <rights>All rights reserved 2026, fantasykai</rights>
   <subtitle>君子终日乾乾，夕惕若厉，无咎</subtitle>
   <title>枫哲's文栖小筑</title>
-  <updated>2026-10-10T01:56:15.404Z</updated>
+  <updated>2026-10-20T06:08:27.339Z</updated>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT, DeepSeek, 产业, OpenAI, Agent, 机器人, 开源, GPT, 模型, Meta, 推理, 观点" scheme="https://aimak.cn/tags/AI-HOT-DeepSeek-%E4%BA%A7%E4%B8%9A-OpenAI-Agent-%E6%9C%BA%E5%99%A8%E4%BA%BA-%E5%BC%80%E6%BA%90-GPT-%E6%A8%A1%E5%9E%8B-Meta-%E6%8E%A8%E7%90%86-%E8%A7%82%E7%82%B9/"/>
+    <id>https://aimak.cn/posts/102020/</id>
+    <link href="https://aimak.cn/posts/102020/"/>
+    <published>2026-10-20T06:08:27.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>数据来自 AI HOT 过去 24 小时精选动态，本文在原始资讯基础上补充趋势点评、落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
+</blockquote>
+<h2 id="今日总览"><a href="#今日总览" class="headerlink"]]>
+    </summary>
+    <title>AI HOT 日报 2026-10-20：DeepSeek、OpenAI、Redact 调查</title>
+    <updated>2026-10-20T06:08:27.339Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT" scheme="https://aimak.cn/tags/AI-HOT/"/>
+    <category term="AI日报" scheme="https://aimak.cn/tags/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="Agent" scheme="https://aimak.cn/tags/Agent/"/>
+    <category term="开放权重" scheme="https://aimak.cn/tags/%E5%BC%80%E6%94%BE%E6%9D%83%E9%87%8D/"/>
+    <category term="数据治理" scheme="https://aimak.cn/tags/%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86/"/>
+    <id>https://aimak.cn/posts/261015/</id>
+    <link href="https://aimak.cn/posts/261015/"/>
+    <published>2026-10-15T07:44:54.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>时间窗：<strong>北京时间 2026 年 10 月 14 日 15:44:54 至 10 月 15 日 15:44:54</strong>。数据来自 <a href="https://aihot.virxact.com/">AI HOT</a>，共 19 条精选动态。合并两组重复报道，并将上下文工程两条动态合读后，选取 10 个重点主题，另附 6 则快讯。本站按来源摘要转述，不将聚合摘要当作原文引用；未逐一独立核实厂商指标与法律文件。“点评”“建议”为本站判断。</p>
+</blockquote>
+<p><a href="/podcast/">收听本期播客</a>（浏览器语音播报，重点解读部分）｜<a href="/podcast/history/">历史播客</a></p>
+<h2 id="今日判断"><a href="#今日判断" class="headerlink" title="今日判断"></a>今日判断</h2><p>过去一天值得关注的，不只是模型又增加了几个选项，而是 AI 产品正在延伸到交付之后：网站的数据管理、应用的增长、长任务的恢复，以及用户数据的退出机制。能力越容易获得，验证与责任越不能外包。</p>
+<ul>
+<li><strong>模型选择：</strong> 开放权重与订阅可用性扩大，先对齐许可证、任务质量与总成本。</li>
+<li><strong>工作流交付：</strong> 从生成草稿走向持续执行，必须具备可恢复状态和人工验收。</li>
+<li><strong>数据责任：</strong> 诉讼与数据处置报道提醒我们，安全和退出机制都应前置。</li>
+</ul>]]>
+    </summary>
+    <title>AI HOT 日报 2026-10-15：开放权重、工作流交付与数据责任</title>
+    <updated>2026-10-15T07:49:28.919Z</updated>
+  </entry>
   <entry>
     <author>
       <name>fantasykai</name>
@@ -354,41 +400,5 @@
     </summary>
     <title>AI HOT 日报 2026-08-28：Midjourney V8.2、Gemini 实时转写与 Grok 安全治理</title>
     <updated>2026-08-28T02:18:23.470Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, Google, 开源, 模型, 产品, Claude, OpenAI, Anthropic, 观点, 推理, AI日报, AI资讯" scheme="https://aimak.cn/tags/AI-HOT-Google-%E5%BC%80%E6%BA%90-%E6%A8%A1%E5%9E%8B-%E4%BA%A7%E5%93%81-Claude-OpenAI-Anthropic-%E8%A7%82%E7%82%B9-%E6%8E%A8%E7%90%86-AI%E6%97%A5%E6%8A%A5-AI%E8%B5%84%E8%AE%AF/"/>
-    <id>https://aimak.cn/posts/82626/</id>
-    <link href="https://aimak.cn/posts/82626/"/>
-    <published>2026-08-26T06:27:53.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>数据来自 AI HOT 过去 24 小时精选动态，本文在原始资讯基础上补充趋势点评、落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
-</blockquote>
-<h2 id="今日总览"><a href="#今日总览" class="headerlink"]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-26：WeatherNext、OpenWorker、Claude</title>
-    <updated>2026-08-26T06:27:53.603Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, OpenAI, AI安全, 网络安全, Agent, 治理, AI日报, AI资讯" scheme="https://aimak.cn/tags/AI-HOT-OpenAI-AI%E5%AE%89%E5%85%A8-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8-Agent-%E6%B2%BB%E7%90%86-AI%E6%97%A5%E6%8A%A5-AI%E8%B5%84%E8%AE%AF/"/>
-    <id>https://aimak.cn/posts/82424/</id>
-    <link href="https://aimak.cn/posts/82424/"/>
-    <published>2026-08-24T03:18:14.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>数据来自 AI HOT 过去 24 小时精选动态（抓取锚点：2026-08-24 11:18，北京时间）。本期仅收录 1 条精选资讯；本文不为凑篇幅扩写未经核实的新闻，而是围绕这一条强信号补充点评与行动建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
-</blockquote>
-<h2 id="今日总览"><a]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-24：OpenAI 警示 AI 网络攻击风险</title>
-    <updated>2026-08-24T03:20:08.440Z</updated>
   </entry>
 </feed>
