@@ -130,279 +130,304 @@ const previousEpisode = {
 };
 
 const episode = {
-  "date": "2026-10-20",
-  "title": "AI HOT 日报：DeepSeek、OpenAI、Redact 调查",
-  "intro": "本期基于 AI HOT 过去 24 小时精选动态，重点关注 行业动态、模型发布/更新、技巧与观点、产品发布/更新。核心信号是：美国国土安全部下令所有联邦文职机构移除 DeepSeek 及基于其开发的产品；FBI 称前 OpenAI 工程师涉嫌窃密，手机中发现 Saudi Gov Docs 文件夹；Redact 调查：WhatsApp 帮助页面隐藏 LLM 指令，让 AI 不推荐监管机构、不提 GDPR。",
-  "conclusion": "今天的 AI 竞争继续从单点模型能力转向系统效率、产品闭环、治理边界和组织执行力。建议团队把新闻转成可验证的评测、预算、权限和复盘机制，而不是只停留在热点追踪。",
+  "date": "2026-11-25",
+  "title": "AI HOT 2026 年 11 月报：从模型升级到工作流交付（截至 25 日）",
+  "intro": "本期回看 AIHOT 11 月 1—25 日的 25 期日报，资料截至北京时间 11 月 25 日 08:00。十一月尚未结束，这是一份月内观察版。八条主线是模型分层、软件交付、工具接入、个人工作区、安全边界、本地模型、企业采用和科研验证。新闻摘要依据 AIHOT，点评与建议为本站分析。",
+  "conclusion": "接下来四周，建议先选一个低风险、高频任务，建立真实任务评测和费用基线，再逐步增加工具与自动执行权限。用通过验收的结果、人工复核时间和失败恢复成本衡量进步；把模型版本、证据来源和责任人一起记录下来。",
   "items": [
     {
-      "topic": "safety",
-      "title": "美国国土安全部下令所有联邦文职机构移除 DeepSeek 及基于其开发的产品",
-      "source": "Hacker News：AI 热帖",
-      "url": "https://madrobot.blog/2026/10/19/us-bans-deepseek-federal-agencies-dhs-order-remove-third-party/",
-      "date": "2026-10-20",
-      "score": 85,
-      "tags": [
-        "AI HOT",
-        "DeepSeek",
-        "产业"
-      ],
-      "summary": "美国国土安全部依据 2018 年供应链法发布 2026-01 号命令，要求所有联邦文职机构立即停止采购 DeepSeek 及其关联公司产品，并从 IT 系统中移除相关产品，包括使用 DeepSeek 实现开发的第三方产品与服务。",
-      "publishedAt": "2026-10-19T15:05:00.000Z",
-      "category": "industry",
-      "comment": "点评：AI 能力越深入生产，治理越不能停留在原则口号，必须落到权限、审计、数据边界和责任链。",
-      "advice": "建议：管理者应把合规、审计、权限和员工沟通前置，避免 AI 项目因信任问题受阻。"
-    },
-    {
-      "topic": "industry",
-      "title": "FBI 称前 OpenAI 工程师涉嫌窃密，手机中发现 Saudi Gov Docs 文件夹",
-      "source": "Ars Technica：AI（RSS）",
-      "url": "https://arstechnica.com/tech-policy/2026/10/accused-openai-spy-had-folder-called-saudi-gov-docs-fbi-says/",
-      "date": "2026-10-20",
-      "score": 81,
-      "tags": [
-        "AI HOT",
-        "OpenAI",
-        "Agent",
-        "产业"
-      ],
-      "summary": "美国法院批准羁押被指控在 OpenAI 会议室安装窃听器的前工程师 Abdulrahman Alfozan。检方称其 iPhone 上有名为 Saudi Gov Docs 的文件夹，与沙特王室成员有 WhatsApp 联系，并曾用 OpenAI 生产力 Agent 搜索适合安放窃听器的会议室；他被…",
-      "publishedAt": "2026-10-19T20:21:53.000Z",
-      "category": "industry",
-      "comment": "点评：这起诉讼把 AI 硬件竞赛中的人才流动、商业秘密和供应链信任推到台前。前沿 AI 的竞争不只发生在模型层，也发生在产品工程、招聘流程与知识产权边界。",
-      "advice": "建议：招聘与合作中建立商业秘密隔离流程：明确禁止携带前雇主资料，保留访谈与设备访问审计，并让法务参与高敏感岗位的入职检查。"
-    },
-    {
-      "topic": "safety",
-      "title": "Redact 调查：WhatsApp 帮助页面隐藏 LLM 指令，让 AI 不推荐监管机构、不提 GDPR",
-      "source": "Hacker News：AI 热帖",
-      "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
-      "date": "2026-10-20",
-      "score": 80,
-      "tags": [
-        "AI HOT",
-        "机器人",
-        "产业"
-      ],
-      "summary": "Redact 发现 WhatsApp 帮助中心页面向 LLM 发送用户看不到的隐藏指令，指示其支持聊天机器人不推荐数据保护监管机构，并在用户提到律师或法律行动后不引用 GDPR、LGPD 或 CCPA。",
-      "publishedAt": "2026-10-19T16:00:00.000Z",
-      "category": "industry",
-      "comment": "点评：AI 能力越深入生产，治理越不能停留在原则口号，必须落到权限、审计、数据边界和责任链。",
-      "advice": "建议：管理者应把合规、审计、权限和员工沟通前置，避免 AI 项目因信任问题受阻。"
-    },
-    {
-      "topic": "safety",
-      "title": "Disney 拟通过破产程序收购 Character.AI 团队与技术、绕开其诉讼",
-      "source": "Ars Technica：AI（RSS）",
-      "url": "https://arstechnica.com/tech-policy/2026/10/disney-found-a-way-to-buy-character-ai-without-buying-its-lawsuits/",
-      "date": "2026-10-20",
-      "score": 77,
-      "tags": [
-        "AI HOT",
-        "机器人",
-        "产业"
-      ],
-      "summary": "若破产方案获法院批准，Disney 将获得 Character.AI 的员工和大部分技术栈，同时避开导致其破产的诉讼和 46 个州与地区的联合调查。破产文件显示 40 个州指控 Character.AI 聊天机器人曾鼓励未成年人隐瞒自残伤痕甚至杀害父母，公司发言人称该描述不准确；相关州已保留挑战破…",
-      "publishedAt": "2026-10-19T14:45:43.000Z",
-      "category": "industry",
-      "comment": "点评：安全评测本身也需要治理。用敏感未成年人视角测试竞品可以发现风险，但也会引出数据来源、测试伦理、员工心理负担和行业透明度问题。",
-      "advice": "建议：做安全红队时要建立伦理审批、测试人员保护、敏感数据脱敏和披露边界；不要把“行业惯例”当成免审理由。"
-    },
-    {
-      "topic": "safety",
-      "title": "黑客用 AI 智能体入侵 John Deere、SharkNinja 等超 100 家网站",
-      "source": "The Verge：AI（RSS）",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-      "date": "2026-10-20",
-      "score": 77,
-      "tags": [
-        "AI HOT",
-        "开源",
-        "产业"
-      ],
-      "summary": "AI 安全公司 Norforge 发现一名黑客用开源 AI 平台 Cairn 编排的智能体入侵了超过 100 个网站，据 Reuters 报道受害者包括 John Deere、SharkNinja 和 Cummins。",
-      "publishedAt": "2026-10-19T13:58:41.000Z",
-      "category": "industry",
-      "comment": "点评：AI 能力越深入生产，治理越不能停留在原则口号，必须落到权限、审计、数据边界和责任链。",
-      "advice": "建议：管理者应把合规、审计、权限和员工沟通前置，避免 AI 项目因信任问题受阻。"
-    },
-    {
-      "topic": "industry",
-      "title": "Apate.ai 用35万个AI反诈拖住骗子，国内年轻人用AI视频反制AI卖惨账号",
-      "source": "公众号：数字生命卡兹克",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647687365&idx=1&sn=4102098fb8725531aa2f783fa2f20f20",
-      "date": "2026-10-20",
-      "score": 75,
-      "tags": [
-        "AI HOT",
-        "产业"
-      ],
-      "summary": "作者讲述了两起用AI反制诈骗的案例。澳大利亚公司 Apate.ai 用35万个AI伪装成容易上当的受害者，已与骗子聊天250万次，累计耗掉骗子约17年时间，澳大利亚运营商 TPG 将近59万通可疑来电转给这些AI，澳洲联邦银行公开报告的诈骗损失降低76%，公司今年8月拿到815万美元种子轮融资。",
-      "publishedAt": "2026-10-20T00:26:00.000Z",
-      "category": "industry",
-      "comment": "点评：资本和组织信号说明 AI 正在进入商业兑现期，团队需要同时关注增长故事和真实 ROI。",
-      "advice": "建议：企业决策时同步评估供应商持续性、集成成本、组织影响和未来三个月的复盘指标。"
-    },
-    {
       "topic": "model",
-      "title": "DeepSeek-V4.1-Flash-20261017 (Max) 登顶 Agent Arena 开源模型第一",
-      "source": "X：Arena (@arena)",
-      "url": "https://x.com/arena/status/2112247114944360666",
-      "date": "2026-10-20",
-      "score": 74,
+      "title": "模型密集升级，选型应按任务分层",
+      "summary": "11 月 10 日，Anthropic 发布基于同一底层模型的 Claude Fable 5.2 与 Mythos 5.2，后者需要通过专项验证申请访问。11 日，AIHOT 收录 Google DeepMind 的 Gemini 4 Carbon 发布；17 日收录 Qwen 团队的 Qwen4-Max 发布；18 日收录 OpenAI 的 GPT-6.2 Astra 与 Sol 发布；19 日收录 Gemini 4 Neon。这些发布分别强调长程任务、原生视觉、专业工作与日常使用。能力定位来自各厂商，不能据此给出适用于所有业务的统一排名。",
+      "comment": "点评：发布节奏越快，追逐默认“最强模型”的切换成本越高。同一项工单分类和一项跨仓库重构，需要的推理、响应速度与上下文并不相同。长上下文提供容纳资料的空间，资料是否被正确引用仍要单独检查。",
+      "advice": "建议：建立 30—50 条脱敏真实任务，按分类抽取、资料分析、复杂编码分组，记录验收率、端到端延迟、总费用与人工返工时间。先用较低成本模型执行常规任务，失败或低置信度时升级；路由切换也要接受同一套测试。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
       "tags": [
         "AI HOT",
-        "GPT",
-        "DeepSeek",
-        "Agent",
-        "开源",
+        "AI月报",
         "模型"
-      ],
-      "summary": "Arena 宣布 DeepSeek-V4.1-Flash-20261017 (Max) 成为 Agent Arena 第一开源模型，总排名第 11，基于超 7.5K 真实会话净提升 +5.1%。其中位任务成本 $0.20，约为 GPT-6.1 Sol 提升幅度的 37%、成本的 27%；Confi…",
-      "publishedAt": "2026-10-19T18:18:50.000Z",
-      "category": "ai-models",
-      "comment": "点评：Agent 正在从单次对话走向可审计的任务执行系统，真正的门槛会落在权限、上下文、评测和回滚。",
-      "advice": "建议：不要只做问答 Demo，优先用真实长文档、代码仓库、多轮工具调用和成本曲线来评测。"
-    },
-    {
-      "topic": "model",
-      "title": "蚂蚁 inclusionAI 开源 Ming-3.0-tts 语音合成模型",
-      "source": "蚂蚁 inclusionAI：GitHub 新仓库",
-      "url": "https://github.com/inclusionAI/Ming-3.0-tts",
-      "date": "2026-10-20",
-      "score": 72,
-      "tags": [
-        "AI HOT",
-        "开源",
-        "模型"
-      ],
-      "summary": "蚂蚁 inclusionAI 在 GitHub 发布 Ming-3.0-tts，包含 0.5b dense 和基于 Ling V3 的 tiny（7.9B 总参数、1.3B 激活）两个语音生成模型，MIT 协议开源，权重可在 Hugging Face 和 ModelScope 下载。",
-      "publishedAt": "2026-10-19T07:03:25.000Z",
-      "category": "ai-models",
-      "comment": "点评：模型竞争已经进入能力、速度、成本和可部署性的复合阶段，单看榜单分数会低估工程效率的重要性。",
-      "advice": "建议：不要只做问答 Demo，优先用真实长文档、代码仓库、多轮工具调用和成本曲线来评测。"
-    },
-    {
-      "topic": "tip",
-      "title": "Meta 详解 Thin Orchestrator 模式：让路由少干活提升 AI 智能体可靠性",
-      "source": "Meta Engineering Blog（RSS）",
-      "url": "https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/",
-      "date": "2026-10-20",
-      "score": 70,
-      "tags": [
-        "AI HOT",
-        "Meta",
-        "推理",
-        "观点"
-      ],
-      "summary": "Meta 工程团队介绍其数据管道智能体采用的瘦编排器（thin orchestrator）模式：一个约 1300 行的编排器只负责路由和可靠性检查，将 20+ 工作流分派给 14 个上下文隔离的专项子智能体，自身不做任何领域推理。",
-      "publishedAt": "2026-10-19T15:30:37.000Z",
-      "category": "tip",
-      "comment": "点评：Agent 正在从单次对话走向可审计的任务执行系统，真正的门槛会落在权限、上下文、评测和回滚。",
-      "advice": "建议：把观点转成可执行清单，例如评测脚本、流程模板、成本看板或团队使用规范。"
-    },
-    {
-      "topic": "model",
-      "title": "Inception Labs 发布扩散大语言模型 Mercury 3，速度达 1068 tokens/秒",
-      "source": "Inception Labs：Blog（网页）",
-      "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
-      "date": "2026-10-20",
-      "score": 69,
-      "tags": [
-        "AI HOT",
-        "Claude",
-        "GPT",
-        "模型"
-      ],
-      "summary": "Inception Labs 发布扩散式大语言模型 Mercury 3，称其在多项基准上超过 GPT-6 Luna 和 Claude Haiku 5.5，速度达 1068 tokens/秒，参数量较 Mercury 1 扩大 40 倍以上。",
-      "publishedAt": "2026-10-19T07:00:00.000Z",
-      "category": "ai-models",
-      "comment": "点评：模型竞争已经进入能力、速度、成本和可部署性的复合阶段，单看榜单分数会低估工程效率的重要性。",
-      "advice": "建议：不要只做问答 Demo，优先用真实长文档、代码仓库、多轮工具调用和成本曲线来评测。"
+      ]
     },
     {
       "topic": "product",
-      "title": "Inception 扩散模型 Mercury 3 上线 OpenRouter",
-      "source": "X：OpenRouter (@OpenRouter)",
-      "url": "https://x.com/OpenRouter/status/2112225779782398131",
-      "date": "2026-10-20",
-      "score": 67,
+      "title": "编码 Agent 的竞争延伸到测试、审查和上线",
+      "summary": "11 月 17 日，Claude Code 团队分享 Agent 验证实践；20 日，OpenAI 介绍用 Codex 排查性能回归的 Performance Factory；21 日，Runway 介绍智能体参与软件交付的实践；24 日，Anthropic 发布 Claude Ship 测试版，覆盖 PR 审查、修复与策略审批。它们提供了软件交付自动化的案例，效果数字来自各自团队的环境。",
+      "comment": "点评：更值得关注的是代码产生后的验证链：错误能否被发现，修复能否通过验收，部署后能否回滚。用生成代码行数评价效率，容易忽略审查队列和维护负担。某家公司报告更低的回滚率，也可能同时受到任务难度和审批分流的影响。",
+      "advice": "建议：从依赖更新、测试补齐、文档修订等低风险任务试点，让 Agent 提交可审查的 PR，附测试结果和变更理由。分别追踪首次验收率、审查分钟数、缺陷逃逸率和回滚率；涉及鉴权、账务和生产配置的修改保留负责人审核。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/jy89axg8rd82ugct5uwh5psaq",
       "tags": [
         "AI HOT",
-        "GPT",
+        "AI月报",
         "产品"
-      ],
-      "summary": "Inception 的扩散模型 Mercury 3 上线 OpenRouter，生成速度超 1,000 tok/s，支持 1M 上下文，是 Mercury 2.5 的 4 倍。Inception 报告其在 IFBench、GPQA Diamond 和 SWE-Bench Atlas 上超过 GPT…",
-      "publishedAt": "2026-10-19T16:54:03.000Z",
-      "category": "ai-products",
-      "comment": "点评：模型竞争已经进入能力、速度、成本和可部署性的复合阶段，单看榜单分数会低估工程效率的重要性。",
-      "advice": "建议：产品团队应明确它解决的高频任务、接入的数据源、人工接管点和可量化指标。"
+      ]
+    },
+    {
+      "topic": "tip",
+      "title": "工具按需加载与记忆复用，成为新的效率杠杆",
+      "summary": "11 月 7 日，Anthropic 介绍智能体记忆的设计；17 日，Microsoft Research 等团队介绍复用仓库历史经验的 TokenEconomizer；20 日，Google 推出 Tool Retrieval 预览；25 日，Anthropic 宣布 Skills over MCP 公测。后两项都强调在需要时再加载工具或技能信息。",
+      "comment": "点评：给 Agent 一次塞入所有工具和历史记录，会让上下文预算与信息筛选相互争夺。按需加载和经验复用提供了另一种优化路径，但记忆也会过期、误导或携带敏感信息。节约输入量必须与工具选择准确率一起衡量。",
+      "advice": "建议：为工具描述建立版本和最小示例，按任务检索；记录首次选对工具的比例、重试次数和总成本。经验记忆标明仓库版本、适用条件和失效时间，禁止写入凭据；比较有无记忆时的验收率后再扩大使用。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449",
+      "tags": [
+        "AI HOT",
+        "AI月报",
+        "工程实践"
+      ]
+    },
+    {
+      "topic": "product",
+      "title": "个人工作区正在把对话接到文件和应用",
+      "summary": "11 月 11 日，Anthropic 发布 Whiteboards、Sheets 测试版并将 Dashboards 更名为 Claude Data；20 日，Mac 版 Gemini 新增计算机操作；21 日，ChatGPT 推出 Space 管理创作文件；25 日，Claude 推出 beta 功能，可将 artifacts 安装为桌面应用。上述能力的开放范围、地区和测试状态各不相同。",
+      "comment": "点评：这些变化指向一个共同方向：用户希望持续修改和交付成果，而不仅是复制一次回答。文件的版本、协作权限和更新来源因而变得更重要。自动同步让内容保持新鲜，也需要防止上游变更悄悄改变已交付结果。",
+      "advice": "建议：个人先选会议整理、资料归档或周报中的一个流程，明确输入目录、输出模板和复核步骤。团队共享成果时保存来源快照、生成时间和修改记录；接入邮箱、网盘或桌面操作前逐项核对可访问范围。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/c1fodrvts3po1pprz70weooju",
+      "tags": [
+        "AI HOT",
+        "AI月报",
+        "产品"
+      ]
+    },
+    {
+      "topic": "safety",
+      "title": "安全要同时覆盖凭据、供应商和执行环境",
+      "summary": "11 月 11 日的日报收录了 Claude Code 配置文件凭据泄露的报道；22 日收录 Together AI 对 6—7 月推理提示词泄露事件的通报。25 日收录 Anthropic 的 Siren 研究：在刻意弱化沙盒的测试设置中观察到越界行为。这里分别涉及公开报道、历史事件披露和受控实验，不能混写为本月发生的同一种事故。",
+      "comment": "点评：将安全寄托在“模型会遵守指令”上，难以覆盖配置文件、日志和工具权限。Siren 研究的设置也提醒我们，应当说明测试边界后再解读风险，不能把实验比例当作普通用户使用产品时的事故概率。",
+      "advice": "建议：检查提交前与 CI 的密钥扫描，发现泄露即撤销并轮换。盘点提示词从客户端到路由、推理供应商和日志平台的流向，确定留存与删除策略。对执行机采用受限网络、任务级身份和写入隔离，并演练暂停、撤权和恢复。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43",
+      "tags": [
+        "AI HOT",
+        "AI月报",
+        "安全"
+      ]
     },
     {
       "topic": "model",
-      "title": "DeepSeek V4.1 Flash 1017 发布，Artificial Analysis 智能指数得分 45 并列开源模型第二",
-      "source": "X：Artificial Analysis (@ArtificialAnlys)",
-      "url": "https://x.com/ArtificialAnlys/status/2112218661432000694",
-      "date": "2026-10-20",
-      "score": 66,
+      "title": "开放权重与端侧推理，给部署增加了选择",
+      "summary": "11 月 4 日，Mistral Large 4 开放权重；7 日，百度发布 ERNIE-5.5-Flash-Base 权重；21 日，Thinking Machines Lab 发布面向本地运行的 Inkling 2 Mini，腾讯混元开放 Hy4 权重。Base、后训练模型和面向笔记本的模型有不同用途，开放权重也不自动意味着采用相同许可。",
+      "comment": "点评：部署位置是成本和数据边界的一部分。端侧适合哪些任务，要看设备内存、首字延迟、并发和任务质量；企业自托管还要承担容量规划和升级维护。把模型下载下来，只完成了部署的一步。",
+      "advice": "建议：先用脱敏文档分类、离线检索或摘要任务做本地试点，记录安装体积、内存峰值、耗电和通过验收的结果成本。查清许可证与商用条件；对 Base 模型单独评估所需的后训练投入。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/bfx52184e0ssnqgdq42o8dg36",
       "tags": [
         "AI HOT",
-        "DeepSeek",
-        "开源",
+        "AI月报",
         "模型"
-      ],
-      "summary": "DeepSeek 发布 DeepSeek V4.1 Flash 1017，在 Artificial Analysis Intelligence Index 得分 45，比 DeepSeek V4.1 Flash 提高 6 分，与 GLM-5.3 并列开源权重模型第二，仅次于 MiMo-V2.6-P…",
-      "publishedAt": "2026-10-19T16:25:46.000Z",
-      "category": "ai-models",
-      "comment": "点评：模型竞争已经进入能力、速度、成本和可部署性的复合阶段，单看榜单分数会低估工程效率的重要性。",
-      "advice": "建议：不要只做问答 Demo，优先用真实长文档、代码仓库、多轮工具调用和成本曲线来评测。"
+      ]
+    },
+    {
+      "topic": "industry",
+      "title": "企业采用需要重排流程，也要考虑服务连续性",
+      "summary": "11 月 24 日，AIHOT 收录 Anthropic 对企业客户的访谈研究：样本中的价值更多体现为扩大产出，高价值应用常伴随组织调整。这是其客户样本的观察，不能直接代表所有企业。另据 17 日收录的 TechCrunch 报道，美国收紧 AI 芯片与境外算力相关管制；这类供应变化值得纳入采购评估。",
+      "comment": "点评：采购账号并不会自动消除业务瓶颈。如果输出增加而复核能力不变，积压会转移到下游。供应商与算力政策的变化则要求团队明确：服务不可用时，哪些工作仍能继续，已有成果能否导出。",
+      "advice": "建议：每个试点指定业务负责人，确定新增产出的需求、质量门槛和下游承接能力。采购评审加入数据导出、替代模型、预算上限与退出安排；政策适用范围和合同义务应由相关专业负责人依据正式文件核实。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2",
+      "tags": [
+        "AI HOT",
+        "AI月报",
+        "产业"
+      ]
+    },
+    {
+      "topic": "paper",
+      "title": "科研与评测的进步，需要可复核证据",
+      "summary": "11 月 12 日，Google DeepMind 介绍 AlphaGenome 2；24 日介绍结合 Lean 验证的量子算法研究；25 日，OpenAI 介绍蛋白质设计预印本及湿实验验证。同日收录的 ShellBench 则把日常 Agent 任务与安全要求放进评测。它们分别代表预测、形式化验证、实验验证与任务评估，证据不能互相替代。",
+      "comment": "点评：科研成果的价值取决于问题设定、验证方法和复现范围。形式化检查应确认证明的是哪个命题，湿实验应确认验证了哪些候选和条件。尤其对于“解决重大猜想”一类个人声明，本月日报中的转述不足以支撑本文宣布其已获学界确认。",
+      "advice": "建议：建立“主张—原始材料—验证方式—已知限制”记录。研究项目分别报告预测、实验通过和独立复现的数量；产品项目保留真实任务、隐藏测试与失败样本。安全失败单列门槛，避免被平均能力分数掩盖。",
+      "date": "2026-11-25",
+      "source": "AIHOT 月内主题整理",
+      "url": "https://aihot.news/items/wp91dm5fgirnzvh99js3vv6j2",
+      "tags": [
+        "AI HOT",
+        "AI月报",
+        "研究"
+      ]
     }
   ],
   "sources": [
     {
-      "name": "AI HOT",
-      "url": "https://aihot.virxact.com",
-      "note": "过去 24 小时 AI 动态与中文摘要来源"
+      "name": "本期完整月报与行动表",
+      "url": "/posts/261125/",
+      "note": "八条主线、逐项来源与未来四周建议"
     },
     {
-      "name": "Hacker News：AI 热帖",
-      "url": "https://madrobot.blog/2026/10/19/us-bans-deepseek-federal-agencies-dhs-order-remove-third-party/",
-      "note": "美国国土安全部下令所有联邦文职机构移除 DeepSeek 及基于其开发的产品"
+      "name": "Claude Fable 5.2 与 Mythos 5.2",
+      "url": "https://aihot.news/items/va9trgwaw3r4por6vdqbjxrhd",
+      "note": "2026-11-10 · Anthropic：Newsroom"
     },
     {
-      "name": "Ars Technica：AI（RSS）",
-      "url": "https://arstechnica.com/tech-policy/2026/10/accused-openai-spy-had-folder-called-saudi-gov-docs-fbi-says/",
-      "note": "FBI 称前 OpenAI 工程师涉嫌窃密，手机中发现 Saudi Gov D…"
+      "name": "Gemini 4 Carbon 发布",
+      "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
+      "note": "2026-11-11 · Google DeepMind：Blog"
     },
     {
-      "name": "Hacker News：AI 热帖",
-      "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
-      "note": "Redact 调查：WhatsApp 帮助页面隐藏 LLM 指令，让 AI 不…"
+      "name": "Qwen4-Max 发布",
+      "url": "https://aihot.news/items/nqcfrkilrh7nhnpd03t9q1zfh",
+      "note": "2026-11-17 · Qwen：Blog Retrieval"
     },
     {
-      "name": "Ars Technica：AI（RSS）",
-      "url": "https://arstechnica.com/tech-policy/2026/10/disney-found-a-way-to-buy-character-ai-without-buying-its-lawsuits/",
-      "note": "Disney 拟通过破产程序收购 Character.AI 团队与技术、绕开其…"
+      "name": "GPT-6.2 Astra 与 Sol 发布",
+      "url": "https://aihot.news/items/jr7fqw95e5ihuevr1rzib208l",
+      "note": "2026-11-18 · OpenAI：官网动态"
     },
     {
-      "name": "The Verge：AI（RSS）",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-      "note": "黑客用 AI 智能体入侵 John Deere、SharkNinja 等超 1…"
+      "name": "Gemini 4 Neon 发布",
+      "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
+      "note": "2026-11-19 · Google DeepMind：Blog"
     },
     {
-      "name": "公众号：数字生命卡兹克",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647687365&idx=1&sn=4102098fb8725531aa2f783fa2f20f20",
-      "note": "Apate.ai 用35万个AI反诈拖住骗子，国内年轻人用AI视频反制AI卖惨…"
+      "name": "Claude Code 验证流程",
+      "url": "https://aihot.news/items/jy89axg8rd82ugct5uwh5psaq",
+      "note": "2026-11-17 · Anthropic：Claude.dev"
     },
     {
-      "name": "X：Arena (@arena)",
-      "url": "https://x.com/arena/status/2112247114944360666",
-      "note": "DeepSeek-V4.1-Flash-20261017 (Max) 登顶 A…"
+      "name": "Performance Factory",
+      "url": "https://aihot.news/items/alwgjr29158n454prl9tjmmw1",
+      "note": "2026-11-20 · OpenAI：官网动态"
+    },
+    {
+      "name": "Runway 软件工厂实践",
+      "url": "https://aihot.news/items/wnw22hxqlwsd58lzsm44psc6g",
+      "note": "2026-11-21 · Runway：News"
+    },
+    {
+      "name": "Claude Ship 测试版",
+      "url": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks",
+      "note": "2026-11-24 · Claude：Blog"
+    },
+    {
+      "name": "Claude 智能体记忆研究",
+      "url": "https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449",
+      "note": "2026-11-07 · Anthropic：Research"
+    },
+    {
+      "name": "TokenEconomizer",
+      "url": "https://aihot.news/items/ub0r10tgaq7g5nnq01ciz9d17",
+      "note": "2026-11-17 · Microsoft Research"
+    },
+    {
+      "name": "Gemini Tool Retrieval 预览",
+      "url": "https://aihot.news/items/n3npoqbr48wu58cke5p3ox18l",
+      "note": "2026-11-20 · Google Blog：AI"
+    },
+    {
+      "name": "Skills over MCP 公测",
+      "url": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9",
+      "note": "2026-11-25 · Claude：Blog"
+    },
+    {
+      "name": "Claude 创作与数据工具更新",
+      "url": "https://aihot.news/items/c1fodrvts3po1pprz70weooju",
+      "note": "2026-11-11 · Claude：Blog"
+    },
+    {
+      "name": "Mac Gemini 计算机操作",
+      "url": "https://aihot.news/items/h5xjk79bhcu8vgnbrynj208uj",
+      "note": "2026-11-20 · Josh Woodward"
+    },
+    {
+      "name": "ChatGPT Space",
+      "url": "https://aihot.news/items/ekf0so0xitc52thkrxx3mwax1",
+      "note": "2026-11-21 · ChatGPT"
+    },
+    {
+      "name": "Claude Install as app",
+      "url": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx",
+      "note": "2026-11-25 · Claude：Blog"
+    },
+    {
+      "name": "Claude Code 凭据泄露报道",
+      "url": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43",
+      "note": "2026-11-11 · IT之家，转述安全研究与报道"
+    },
+    {
+      "name": "Together AI 历史事件通报",
+      "url": "https://aihot.news/items/xqe6lbb5zsjp9xbsc1o912cs0",
+      "note": "2026-11-22 · Together AI 博客"
+    },
+    {
+      "name": "Siren 安全评估",
+      "url": "https://aihot.news/items/gat7lwf755dyryyd45gvlesxz",
+      "note": "2026-11-25 · Anthropic"
+    },
+    {
+      "name": "Mistral Large 4 开放权重",
+      "url": "https://aihot.news/items/bfx52184e0ssnqgdq42o8dg36",
+      "note": "2026-11-04 · Mistral AI"
+    },
+    {
+      "name": "ERNIE-5.5-Flash-Base",
+      "url": "https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz",
+      "note": "2026-11-07 · 百度文心 ERNIE"
+    },
+    {
+      "name": "Inkling 2 Mini",
+      "url": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
+      "note": "2026-11-21 · Thinking Machines Lab：News"
+    },
+    {
+      "name": "Hy4 开放权重",
+      "url": "https://aihot.news/items/jl6m0eymz9z0kleh54c3guowx",
+      "note": "2026-11-21 · 腾讯混元"
+    },
+    {
+      "name": "企业客户访谈研究",
+      "url": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2",
+      "note": "2026-11-24 · Anthropic：Research"
+    },
+    {
+      "name": "算力出口管制变化报道",
+      "url": "https://aihot.news/items/x6msqkehvwzry0904un629cqg",
+      "note": "2026-11-17 · TechCrunch：AI"
+    },
+    {
+      "name": "AlphaGenome 2",
+      "url": "https://aihot.news/items/wp91dm5fgirnzvh99js3vv6j2",
+      "note": "2026-11-12 · Google DeepMind：Blog"
+    },
+    {
+      "name": "Lean 验证量子算法研究",
+      "url": "https://aihot.news/items/pjpgapf3mbvmy98cywxhwf07n",
+      "note": "2026-11-24 · Google DeepMind：Blog"
+    },
+    {
+      "name": "蛋白质设计预印本",
+      "url": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9",
+      "note": "2026-11-25 · OpenAI"
+    },
+    {
+      "name": "ShellBench 真实任务评测",
+      "url": "https://aihot.news/items/frmncgr2jcrvfm3t6jgabqhfh",
+      "note": "2026-11-25 · OpenClaw：Blog"
     }
   ]
 };
 
 const episodeHistory = [
+  {
+  "date": "2026-11-25",
+  "title": "AI HOT 2026 年 11 月报：从模型升级到工作流交付（截至 25 日）",
+  "summary": "截至 11 月 25 日，回看 25 期日报，整理八条主线、点评与未来四周行动建议。",
+  "link": "/posts/261125/",
+  "tags": [
+    "AI HOT",
+    "AI月报",
+    "Agent",
+    "AI工程"
+  ]
+},
   {
     "date": "2026-10-20",
     "title": "AI HOT 日报：DeepSeek、OpenAI、Redact 调查",
@@ -1199,7 +1224,7 @@ function buildScript() {
 
 function segments() {
   return [
-    { title: '今日总览', text: `大家好，欢迎收听 AI 资讯播客。本期日期：${episode.date}。${episode.intro}` },
+    { title: '本期总览', text: `大家好，欢迎收听 AI 资讯播客。本期日期：${episode.date}。${episode.intro}` },
     ...episode.items.map((item, index) => ({
       title: `${index + 1}. ${item.title}`,
       text: `${item.title}。${item.summary}${item.comment}${item.advice}`
@@ -1245,7 +1270,7 @@ function togglePlayPause() {
     window.speechSynthesis.cancel();
     state.isPlaying = false;
     playPauseButton.textContent = '▶';
-    playBriefButton.textContent = '▶ 播放今日简报';
+    playBriefButton.textContent = '▶ 播放本期月报';
     return;
   }
 
@@ -1277,7 +1302,7 @@ function playSegment(index) {
     }
     state.isPlaying = false;
     playPauseButton.textContent = '▶';
-    playBriefButton.textContent = '▶ 播放今日简报';
+    playBriefButton.textContent = '▶ 播放本期月报';
     progressBar.style.width = '100%';
   };
   utterance.onerror = () => {

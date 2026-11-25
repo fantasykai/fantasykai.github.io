@@ -10,7 +10,29 @@
   <rights>All rights reserved 2026, fantasykai</rights>
   <subtitle>君子终日乾乾，夕惕若厉，无咎</subtitle>
   <title>枫哲's文栖小筑</title>
-  <updated>2026-10-20T06:08:27.339Z</updated>
+  <updated>2026-11-25T01:36:26.753Z</updated>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT" scheme="https://aimak.cn/tags/AI-HOT/"/>
+    <category term="Agent" scheme="https://aimak.cn/tags/Agent/"/>
+    <category term="AI安全" scheme="https://aimak.cn/tags/AI%E5%AE%89%E5%85%A8/"/>
+    <category term="AI月报" scheme="https://aimak.cn/tags/AI%E6%9C%88%E6%8A%A5/"/>
+    <category term="AI工程" scheme="https://aimak.cn/tags/AI%E5%B7%A5%E7%A8%8B/"/>
+    <id>https://aimak.cn/posts/261125/</id>
+    <link href="https://aimak.cn/posts/261125/"/>
+    <published>2026-11-25T04:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>范围说明：</strong> 今天是 2026 年 11 月 25 日，11 月尚未结束。本文为截至 25 日的月内观察版，不包含 26—30 日，也不代表 AIHOT 官方月报。本文实时回看了 AIHOT 标注为 11 月 1—25 日的 25 期日报；固定日报的整体窗口为北京时间 <strong>10 月 31 日 08:00 至 11 月 25 日 08:00</strong>。下文以 11 月动态为主，历史事件按披露时间注明，同一发布的跟进按主题合并。厂商主张与报道不等于本站独立实测，点评、建议均为本站分析。<a href="/podcast/">收听本期播客</a>（浏览器语音播报）。</p>
+</blockquote>
+<p>十一月最值得关注的变化，是模型升级与软件交付、个人工作区、工具治理同时向前推进。我的判断是：<strong>团队接下来的收益，越来越取决于如何定义任务、验证结果和控制执行边界。</strong> 新模型值得试，但每次试验都应回答：它让哪一项工作变得更可靠、更省时，代价是什么？</p>]]>
+    </summary>
+    <title>AI HOT 2026 年 11 月报：从模型升级到工作流交付（截至 25 日）</title>
+    <updated>2026-11-25T01:36:26.753Z</updated>
+  </entry>
   <entry>
     <author>
       <name>fantasykai</name>
@@ -382,23 +404,5 @@
     </summary>
     <title>AI HOT 日报 2026-08-29：腾讯混元发布、Anthropic、AI 工程师笔记本</title>
     <updated>2026-08-29T03:46:23.442Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, Midjourney, Gemini, 视频生成, 语音转写, Grok, AI安全, NVIDIA, GLM, AI日报, AI资讯" scheme="https://aimak.cn/tags/AI-HOT-Midjourney-Gemini-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90-%E8%AF%AD%E9%9F%B3%E8%BD%AC%E5%86%99-Grok-AI%E5%AE%89%E5%85%A8-NVIDIA-GLM-AI%E6%97%A5%E6%8A%A5-AI%E8%B5%84%E8%AE%AF/"/>
-    <id>https://aimak.cn/posts/82828/</id>
-    <link href="https://aimak.cn/posts/82828/"/>
-    <published>2026-08-28T02:30:00.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>本文基于 AI HOT 过去 24 小时的 9 条精选动态整理，补充趋势点评与落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。资讯摘要用于快速理解，具体事实请以每条原始链接为准。</p>
-</blockquote>
-<h2 id="今日总览"><a href="#今日总览" class="headerlink"]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-28：Midjourney V8.2、Gemini 实时转写与 Grok 安全治理</title>
-    <updated>2026-08-28T02:18:23.470Z</updated>
   </entry>
 </feed>
