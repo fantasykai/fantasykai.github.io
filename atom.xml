@@ -10,7 +10,50 @@
   <rights>All rights reserved 2026, fantasykai</rights>
   <subtitle>君子终日乾乾，夕惕若厉，无咎</subtitle>
   <title>枫哲's文栖小筑</title>
-  <updated>2026-11-25T01:36:26.753Z</updated>
+  <updated>2026-12-01T06:37:37.778Z</updated>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT" scheme="https://aimak.cn/tags/AI-HOT/"/>
+    <category term="AI日报" scheme="https://aimak.cn/tags/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="Agent" scheme="https://aimak.cn/tags/Agent/"/>
+    <category term="模型评测" scheme="https://aimak.cn/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E6%B5%8B/"/>
+    <category term="音频生成" scheme="https://aimak.cn/tags/%E9%9F%B3%E9%A2%91%E7%94%9F%E6%88%90/"/>
+    <id>https://aimak.cn/posts/261201/</id>
+    <link href="https://aimak.cn/posts/261201/"/>
+    <published>2026-12-01T06:35:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>时间与来源：</strong> 本期查询于北京时间 2026 年 12 月 1 日 14:35，关注 <strong>2026 年 11 月 30 日 14:35 至 12 月 1 日 14:35（北京时间）</strong>。AIHOT 的滚动精选返回中含有发布时间早于窗口的条目，本文按其标注的北京时间筛选，选出七个主题，按返回顺序呈现，不作排名。固定日报的 08:00 截止口径与本次滚动窗口不同。<a href="/podcast/">收听本期播客</a>（浏览器语音播报）。</p>
+</blockquote>
+<h2 id="今日判断：关注成果如何被修改、审查与复核"><a href="#今日判断：关注成果如何被修改、审查与复核" class="headerlink" title="今日判断：关注成果如何被修改、审查与复核"></a>今日判断：关注成果如何被修改、审查与复核</h2><p>从音频分轨到多智能体审查，再到跨模态检索，我更关心这些工具能否给下游留下清楚的修改入口和证据。对团队而言，一个值得采纳的功能应能回答：出错时改哪里、谁来验收、用了哪些资料、最终花了多少时间。</p>
+<p>这也是本文的观察角度：模型和产品发布提供候选方案，真实业务样本决定是否采用。下面的动态、点评与建议分别陈述。</p>]]>
+    </summary>
+    <title>AI HOT 2026-12-01 日报：音频生产、多智能体审查与前沿安全</title>
+    <updated>2026-12-01T06:37:37.778Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>fantasykai</name>
+    </author>
+    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
+    <category term="AI HOT" scheme="https://aimak.cn/tags/AI-HOT/"/>
+    <category term="AI日报" scheme="https://aimak.cn/tags/AI%E6%97%A5%E6%8A%A5/"/>
+    <category term="Agent" scheme="https://aimak.cn/tags/Agent/"/>
+    <category term="AI安全" scheme="https://aimak.cn/tags/AI%E5%AE%89%E5%85%A8/"/>
+    <category term="模型评测" scheme="https://aimak.cn/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E6%B5%8B/"/>
+    <id>https://aimak.cn/posts/261126/</id>
+    <link href="https://aimak.cn/posts/261126/"/>
+    <published>2026-11-25T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>资料范围：</strong> 本文依据 AIHOT 标注的「过去 24 小时精选」和 2026 年 11 月 26 日日报整理。日报覆盖北京时间 <strong>11 月 25 日 08:00 至 11 月 26 日]]>
+    </summary>
+    <title>AI HOT 过去 24 小时：Agent 交付提速，安全与数据边界受关注</title>
+    <updated>2026-11-26T08:00:39.862Z</updated>
+  </entry>
   <entry>
     <author>
       <name>fantasykai</name>
@@ -368,41 +411,5 @@
     </summary>
     <title>AI HOT 日报 2026-08-31：ChatGPT Work、Anthropic、AI 智能体自主协作</title>
     <updated>2026-08-31T06:21:51.051Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, Agent, 软件工程, 多智能体, 论文, Qwen, 本地部署, AI安全" scheme="https://aimak.cn/tags/AI-HOT-Agent-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B-%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93-%E8%AE%BA%E6%96%87-Qwen-%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2-AI%E5%AE%89%E5%85%A8/"/>
-    <id>https://aimak.cn/posts/83030/</id>
-    <link href="https://aimak.cn/posts/83030/"/>
-    <published>2026-08-30T04:32:52.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>数据来自 AI HOT 过去 24 小时精选动态（北京时间 8 月 29 日 12:32 至 8 月 30 日 12:32）。本文在原始资讯基础上补充趋势点评与落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
-</blockquote>
-<h2 id="今日总览"><a href="#今日总览"]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-30：Uber Agent、AI 文明与本地 Qwen</title>
-    <updated>2026-08-30T04:35:20.962Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>fantasykai</name>
-    </author>
-    <category term="AI" scheme="https://aimak.cn/categories/AI/"/>
-    <category term="AI HOT, 开源, 模型, Anthropic, Claude, 论文, OpenAI, RAG, 观点, Google, Gemini, 产业" scheme="https://aimak.cn/tags/AI-HOT-%E5%BC%80%E6%BA%90-%E6%A8%A1%E5%9E%8B-Anthropic-Claude-%E8%AE%BA%E6%96%87-OpenAI-RAG-%E8%A7%82%E7%82%B9-Google-Gemini-%E4%BA%A7%E4%B8%9A/"/>
-    <id>https://aimak.cn/posts/82929/</id>
-    <link href="https://aimak.cn/posts/82929/"/>
-    <published>2026-08-29T03:46:23.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>数据来自 AI HOT 过去 24 小时精选动态，本文在原始资讯基础上补充趋势点评、落地建议，并同步更新到本站「<a href="/podcast/">AI 资讯播客</a>」。</p>
-</blockquote>
-<h2 id="今日总览"><a href="#今日总览" class="headerlink"]]>
-    </summary>
-    <title>AI HOT 日报 2026-08-29：腾讯混元发布、Anthropic、AI 工程师笔记本</title>
-    <updated>2026-08-29T03:46:23.442Z</updated>
   </entry>
 </feed>

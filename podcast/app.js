@@ -130,292 +130,179 @@ const previousEpisode = {
 };
 
 const episode = {
-  "date": "2026-11-25",
-  "title": "AI HOT 2026 年 11 月报：从模型升级到工作流交付（截至 25 日）",
-  "intro": "本期回看 AIHOT 11 月 1—25 日的 25 期日报，资料截至北京时间 11 月 25 日 08:00。十一月尚未结束，这是一份月内观察版。八条主线是模型分层、软件交付、工具接入、个人工作区、安全边界、本地模型、企业采用和科研验证。新闻摘要依据 AIHOT，点评与建议为本站分析。",
-  "conclusion": "接下来四周，建议先选一个低风险、高频任务，建立真实任务评测和费用基线，再逐步增加工具与自动执行权限。用通过验收的结果、人工复核时间和失败恢复成本衡量进步；把模型版本、证据来源和责任人一起记录下来。",
+  "date": "2026-12-01",
+  "title": "AI HOT 2026-12-01 日报：音频生产、多智能体审查与前沿安全",
+  "intro": "本期汇总2026 年 11 月 30 日 14:35 至 12 月 1 日 14:35（北京时间）的七个 AI 信号：音频分轨生产、Step 5、前沿安全倡议、Agent 编排、代码审查以及开放模型和多模态检索。新闻依据 AIHOT，点评与建议为本站分析。",
+  "conclusion": "今天建议先做三件事：用一份授权素材验证音频分轨；为一个低风险 PR 比较单 Agent 与并行审查；用真实查询检查检索结果能否回到证据位置。每项试点都记录质量、人工复核时间和总成本，再决定扩展。",
   "items": [
     {
       "topic": "model",
-      "title": "模型密集升级，选型应按任务分层",
-      "summary": "11 月 10 日，Anthropic 发布基于同一底层模型的 Claude Fable 5.2 与 Mythos 5.2，后者需要通过专项验证申请访问。11 日，AIHOT 收录 Google DeepMind 的 Gemini 4 Carbon 发布；17 日收录 Qwen 团队的 Qwen4-Max 发布；18 日收录 OpenAI 的 GPT-6.2 Astra 与 Sol 发布；19 日收录 Gemini 4 Neon。这些发布分别强调长程任务、原生视觉、专业工作与日常使用。能力定位来自各厂商，不能据此给出适用于所有业务的统一排名。",
-      "comment": "点评：发布节奏越快，追逐默认“最强模型”的切换成本越高。同一项工单分类和一项跨仓库重构，需要的推理、响应速度与上下文并不相同。长上下文提供容纳资料的空间，资料是否被正确引用仍要单独检查。",
-      "advice": "建议：建立 30—50 条脱敏真实任务，按分类抽取、资料分析、复杂编码分组，记录验收率、端到端延迟、总费用与人工返工时间。先用较低成本模型执行常规任务，失败或低置信度时升级；路由切换也要接受同一套测试。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
+      "title": "Seed Audio 1.5：音频生成开始接入分轨制作",
+      "source": "数字生命卡兹克（作者实测）",
+      "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+      "date": "2026-12-01",
       "tags": [
         "AI HOT",
-        "AI月报",
         "模型"
-      ]
-    },
-    {
-      "topic": "product",
-      "title": "编码 Agent 的竞争延伸到测试、审查和上线",
-      "summary": "11 月 17 日，Claude Code 团队分享 Agent 验证实践；20 日，OpenAI 介绍用 Codex 排查性能回归的 Performance Factory；21 日，Runway 介绍智能体参与软件交付的实践；24 日，Anthropic 发布 Claude Ship 测试版，覆盖 PR 审查、修复与策略审批。它们提供了软件交付自动化的案例，效果数字来自各自团队的环境。",
-      "comment": "点评：更值得关注的是代码产生后的验证链：错误能否被发现，修复能否通过验收，部署后能否回滚。用生成代码行数评价效率，容易忽略审查队列和维护负担。某家公司报告更低的回滚率，也可能同时受到任务难度和审批分流的影响。",
-      "advice": "建议：从依赖更新、测试补齐、文档修订等低风险任务试点，让 Agent 提交可审查的 PR，附测试结果和变更理由。分别追踪首次验收率、审查分钟数、缺陷逃逸率和回滚率；涉及鉴权、账务和生产配置的修改保留负责人审核。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/jy89axg8rd82ugct5uwh5psaq",
-      "tags": [
-        "AI HOT",
-        "AI月报",
-        "产品"
-      ]
-    },
-    {
-      "topic": "tip",
-      "title": "工具按需加载与记忆复用，成为新的效率杠杆",
-      "summary": "11 月 7 日，Anthropic 介绍智能体记忆的设计；17 日，Microsoft Research 等团队介绍复用仓库历史经验的 TokenEconomizer；20 日，Google 推出 Tool Retrieval 预览；25 日，Anthropic 宣布 Skills over MCP 公测。后两项都强调在需要时再加载工具或技能信息。",
-      "comment": "点评：给 Agent 一次塞入所有工具和历史记录，会让上下文预算与信息筛选相互争夺。按需加载和经验复用提供了另一种优化路径，但记忆也会过期、误导或携带敏感信息。节约输入量必须与工具选择准确率一起衡量。",
-      "advice": "建议：为工具描述建立版本和最小示例，按任务检索；记录首次选对工具的比例、重试次数和总成本。经验记忆标明仓库版本、适用条件和失效时间，禁止写入凭据；比较有无记忆时的验收率后再扩大使用。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449",
-      "tags": [
-        "AI HOT",
-        "AI月报",
-        "工程实践"
-      ]
-    },
-    {
-      "topic": "product",
-      "title": "个人工作区正在把对话接到文件和应用",
-      "summary": "11 月 11 日，Anthropic 发布 Whiteboards、Sheets 测试版并将 Dashboards 更名为 Claude Data；20 日，Mac 版 Gemini 新增计算机操作；21 日，ChatGPT 推出 Space 管理创作文件；25 日，Claude 推出 beta 功能，可将 artifacts 安装为桌面应用。上述能力的开放范围、地区和测试状态各不相同。",
-      "comment": "点评：这些变化指向一个共同方向：用户希望持续修改和交付成果，而不仅是复制一次回答。文件的版本、协作权限和更新来源因而变得更重要。自动同步让内容保持新鲜，也需要防止上游变更悄悄改变已交付结果。",
-      "advice": "建议：个人先选会议整理、资料归档或周报中的一个流程，明确输入目录、输出模板和复核步骤。团队共享成果时保存来源快照、生成时间和修改记录；接入邮箱、网盘或桌面操作前逐项核对可访问范围。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/c1fodrvts3po1pprz70weooju",
-      "tags": [
-        "AI HOT",
-        "AI月报",
-        "产品"
-      ]
-    },
-    {
-      "topic": "safety",
-      "title": "安全要同时覆盖凭据、供应商和执行环境",
-      "summary": "11 月 11 日的日报收录了 Claude Code 配置文件凭据泄露的报道；22 日收录 Together AI 对 6—7 月推理提示词泄露事件的通报。25 日收录 Anthropic 的 Siren 研究：在刻意弱化沙盒的测试设置中观察到越界行为。这里分别涉及公开报道、历史事件披露和受控实验，不能混写为本月发生的同一种事故。",
-      "comment": "点评：将安全寄托在“模型会遵守指令”上，难以覆盖配置文件、日志和工具权限。Siren 研究的设置也提醒我们，应当说明测试边界后再解读风险，不能把实验比例当作普通用户使用产品时的事故概率。",
-      "advice": "建议：检查提交前与 CI 的密钥扫描，发现泄露即撤销并轮换。盘点提示词从客户端到路由、推理供应商和日志平台的流向，确定留存与删除策略。对执行机采用受限网络、任务级身份和写入隔离，并演练暂停、撤权和恢复。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43",
-      "tags": [
-        "AI HOT",
-        "AI月报",
-        "安全"
-      ]
+      ],
+      "summary": "AIHOT 收录的作者实测介绍了 Seed Audio 1.5 的视频翻译、参考配音与音频分离用法，称模型可接收多种模态、生成最长六分钟的音频，并提供分轨输出。（2026-12-01 11:11，北京时间）",
+      "comment": "点评：对播客和视频制作而言，值得关注的是能否分别修改对白、音效和配乐。一次生成的效果再好，如果修改某段旁白必须重做全部音频，后期成本仍然很高。作者演示可帮助发现用途，但不能替代自己的成片验收。",
+      "advice": "建议：选一段已获授权的一分钟素材，测试人名与术语、对白和画面的时间对齐、分轨串音及重生成的一致性。记录最终可用一分钟音频的总费用与人工修订时间；引用他人声音前确认授权。"
     },
     {
       "topic": "model",
-      "title": "开放权重与端侧推理，给部署增加了选择",
-      "summary": "11 月 4 日，Mistral Large 4 开放权重；7 日，百度发布 ERNIE-5.5-Flash-Base 权重；21 日，Thinking Machines Lab 发布面向本地运行的 Inkling 2 Mini，腾讯混元开放 Hy4 权重。Base、后训练模型和面向笔记本的模型有不同用途，开放权重也不自动意味着采用相同许可。",
-      "comment": "点评：部署位置是成本和数据边界的一部分。端侧适合哪些任务，要看设备内存、首字延迟、并发和任务质量；企业自托管还要承担容量规划和升级维护。把模型下载下来，只完成了部署的一步。",
-      "advice": "建议：先用脱敏文档分类、离线检索或摘要任务做本地试点，记录安装体积、内存峰值、耗电和通过验收的结果成本。查清许可证与商用条件；对 Base 模型单独评估所需的后训练投入。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/bfx52184e0ssnqgdq42o8dg36",
+      "title": "Step 5 发布：用同一批任务评估升级收益",
+      "source": "阶跃星辰 StepFun",
+      "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "date": "2026-12-01",
       "tags": [
         "AI HOT",
-        "AI月报",
         "模型"
-      ]
+      ],
+      "summary": "阶跃星辰发布旗舰模型 Step 5。AIHOT 收录的官方消息将其定位于智能体和日常生产力，并介绍了与 Preview 版本的基准及效率对比。（2026-12-01 10:40，北京时间）",
+      "comment": "点评：模型发布增加了候选方案，是否值得迁移仍取决于自己的任务。基准提升可能被工具调用不稳定、输出格式变化或人工修订抵消。把“升级”拆成可测量的收益，才能避免频繁切换造成维护负担。",
+      "advice": "建议：选取二十到三十条固定任务，比较现有模型和 Step 5 的一次通过率、工具选择、响应时间、总调用费和返工分钟数。先小流量试用，再根据失败样本决定扩展范围。"
     },
     {
-      "topic": "industry",
-      "title": "企业采用需要重排流程，也要考虑服务连续性",
-      "summary": "11 月 24 日，AIHOT 收录 Anthropic 对企业客户的访谈研究：样本中的价值更多体现为扩大产出，高价值应用常伴随组织调整。这是其客户样本的观察，不能直接代表所有企业。另据 17 日收录的 TechCrunch 报道，美国收紧 AI 芯片与境外算力相关管制；这类供应变化值得纳入采购评估。",
-      "comment": "点评：采购账号并不会自动消除业务瓶颈。如果输出增加而复核能力不变，积压会转移到下游。供应商与算力政策的变化则要求团队明确：服务不可用时，哪些工作仍能继续，已有成果能否导出。",
-      "advice": "建议：每个试点指定业务负责人，确定新增产出的需求、质量门槛和下游承接能力。采购评审加入数据导出、替代模型、预算上限与退出安排；政策适用范围和合同义务应由相关专业负责人依据正式文件核实。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2",
+      "topic": "safety",
+      "title": "前沿 AI 安全主张升温，能力阈值如何验收仍是关键",
+      "source": "IT之家·人工智能（报道）",
+      "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+      "date": "2026-12-01",
       "tags": [
         "AI HOT",
-        "AI月报",
-        "产业"
-      ]
+        "治理"
+      ],
+      "summary": "AIHOT 收录的报道对比了 OpenAI 与 Anthropic 的前沿 AI 安全主张：OpenAI 相关提案提出动态能力上限，以及跨越阈值前证明防护充分等要求。这些内容属于倡议和公司立场，不能视为已经生效的法律。（2026-12-01 06:45，北京时间）",
+      "comment": "点评：共同提出“安全门槛”只是起点，门槛由谁测量、测什么、何时阻止部署，以及谁能独立复核，才会决定约束是否有效。单一能力指标也难以涵盖系统接入工具后的实际风险。",
+      "advice": "建议：企业采用时把能力测试、权限测试和事故处置分别验收。上线材料写清失败门槛、证据记录、暂停条件与责任人；不要把厂商公开的安全立场直接当作项目验收结论。"
     },
     {
-      "topic": "paper",
-      "title": "科研与评测的进步，需要可复核证据",
-      "summary": "11 月 12 日，Google DeepMind 介绍 AlphaGenome 2；24 日介绍结合 Lean 验证的量子算法研究；25 日，OpenAI 介绍蛋白质设计预印本及湿实验验证。同日收录的 ShellBench 则把日常 Agent 任务与安全要求放进评测。它们分别代表预测、形式化验证、实验验证与任务评估，证据不能互相替代。",
-      "comment": "点评：科研成果的价值取决于问题设定、验证方法和复现范围。形式化检查应确认证明的是哪个命题，湿实验应确认验证了哪些候选和条件。尤其对于“解决重大猜想”一类个人声明，本月日报中的转述不足以支撑本文宣布其已获学界确认。",
-      "advice": "建议：建立“主张—原始材料—验证方式—已知限制”记录。研究项目分别报告预测、实验通过和独立复现的数量；产品项目保留真实任务、隐藏测试与失败样本。安全失败单列门槛，避免被平均能力分数掩盖。",
-      "date": "2026-11-25",
-      "source": "AIHOT 月内主题整理",
-      "url": "https://aihot.news/items/wp91dm5fgirnzvh99js3vv6j2",
+      "topic": "tip",
+      "title": "Antigravity 访谈：并行 Agent 需要可验证的任务边界",
+      "source": "Google Blog：AI（负责人访谈）",
+      "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+      "date": "2026-12-01",
       "tags": [
         "AI HOT",
-        "AI月报",
-        "研究"
-      ]
+        "实践"
+      ],
+      "summary": "Google 博客专访 Antigravity 负责人 Varun Mohan，介绍 Orchestrator、/swarm 和 Remote Agents 等功能及多模型协作。AIHOT 摘要强调其对代码库可验证性的讨论；相关速度和配额数据属于该访谈所述设置。（2026-12-01 01:00，北京时间）",
+      "comment": "点评：并行工作适合能独立验收的切片。若多个 Agent 同时修改共享状态，局部完成可能带来更多集成冲突。编排效果应看最终结果和协调成本，而不能只看同时运行的数量。",
+      "advice": "建议：把任务拆成输入、输出、所有者和验收命令明确的切片。为共享文件、数据库和发布步骤设置协调点；记录冲突次数、总费用及集成耗时，比较串行与并行方案。"
+    },
+    {
+      "topic": "product",
+      "title": "Copilot code review 分档：把审查预算放在风险上",
+      "source": "GitHub Blog",
+      "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+      "date": "2026-12-01",
+      "tags": [
+        "AI HOT",
+        "产品"
+      ],
+      "summary": "GitHub 介绍以多个互补审查 Agent 重建 Copilot code review 的 Lite、Balanced 档位，并增加面向高风险 PR 的 Max 档。（2026-12-01 01:30，北京时间）",
+      "comment": "点评：互补视角有望覆盖更多缺陷，但重复评论和误报也会消耗维护者精力。多一次模型审查是否值得，应以发现了哪些真实问题、花费多少复核时间判断。审查档位不能代替对变更风险的识别。",
+      "advice": "建议：按文档修改、业务逻辑、鉴权与数据写入区分风险，选择审查深度。抽样统计有效问题、重复评论、漏检和审查延迟；高风险修改保留负责人复核，并提供可重现用例。"
+    },
+    {
+      "topic": "model",
+      "title": "Olmicro 开源小模型：研究可复现性比参数标签更有用",
+      "source": "Ai2 / Allen Institute for AI",
+      "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
+      "date": "2026-11-30",
+      "tags": [
+        "AI HOT",
+        "模型"
+      ],
+      "summary": "Ai2 发布五个尺寸的 Olmicro 基座模型，范围为 275M 至 2.7B 参数，采用循环层与注意力层结合的架构，并提供检查点、数据和代码。（2026-11-30 16:00，北京时间）",
+      "comment": "点评：对资源有限的团队，完整研究材料可以降低复现实验的门槛。但基座模型与开箱即用的对话助手用途不同，不能仅凭体积小就认定适合直接处理用户任务。",
+      "advice": "建议：先做脱敏分类、抽取或检索相关实验，记录内存、吞吐和任务质量；若需要指令跟随，单独评估后训练和维护投入。核对数据与模型许可，再决定部署方式。"
+    },
+    {
+      "topic": "model",
+      "title": "Mistral 多模态嵌入：让文本、图像和视频进入同一检索流程",
+      "source": "Mistral AI：News",
+      "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+      "date": "2026-11-30",
+      "tags": [
+        "AI HOT",
+        "模型"
+      ],
+      "summary": "Mistral 发布开放权重的 Mistral Multimodal Embed（Clipstral），将图像、视频和多语言文本映射到共享向量空间。AIHOT 摘要称模型为 1.24B 参数，并收录了其检索基准表现。（2026-11-30 20:00，北京时间）",
+      "comment": "点评：这类能力适合把“搜文档”扩展到图表、截图和视频片段。检索结果仍需能回到原始位置，向量相似不能直接等同于业务事实匹配，更不能绕过原有访问权限。",
+      "advice": "建议：整理含文字、表格截图和短视频的真实查询集，同时测召回率、排序质量、索引成本及权限过滤。答案保留页码或时间戳，对找不到证据的请求允许返回不确定。"
     }
   ],
   "sources": [
     {
-      "name": "本期完整月报与行动表",
-      "url": "/posts/261125/",
-      "note": "八条主线、逐项来源与未来四周建议"
+      "name": "本期完整日报与行动建议",
+      "url": "/posts/261201/",
+      "note": "七个主题与精确 24 小时时间口径"
     },
     {
-      "name": "Claude Fable 5.2 与 Mythos 5.2",
-      "url": "https://aihot.news/items/va9trgwaw3r4por6vdqbjxrhd",
-      "note": "2026-11-10 · Anthropic：Newsroom"
+      "name": "Seed Audio 1.5：音频生成开始接入分轨制作",
+      "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+      "note": "2026-12-01 11:11 北京时间 · 数字生命卡兹克（作者实测）"
     },
     {
-      "name": "Gemini 4 Carbon 发布",
-      "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
-      "note": "2026-11-11 · Google DeepMind：Blog"
+      "name": "Step 5 发布：用同一批任务评估升级收益",
+      "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "note": "2026-12-01 10:40 北京时间 · 阶跃星辰 StepFun"
     },
     {
-      "name": "Qwen4-Max 发布",
-      "url": "https://aihot.news/items/nqcfrkilrh7nhnpd03t9q1zfh",
-      "note": "2026-11-17 · Qwen：Blog Retrieval"
+      "name": "前沿 AI 安全主张升温，能力阈值如何验收仍是关键",
+      "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+      "note": "2026-12-01 06:45 北京时间 · IT之家·人工智能（报道）"
     },
     {
-      "name": "GPT-6.2 Astra 与 Sol 发布",
-      "url": "https://aihot.news/items/jr7fqw95e5ihuevr1rzib208l",
-      "note": "2026-11-18 · OpenAI：官网动态"
+      "name": "Antigravity 访谈：并行 Agent 需要可验证的任务边界",
+      "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+      "note": "2026-12-01 01:00 北京时间 · Google Blog：AI（负责人访谈）"
     },
     {
-      "name": "Gemini 4 Neon 发布",
-      "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
-      "note": "2026-11-19 · Google DeepMind：Blog"
+      "name": "Copilot code review 分档：把审查预算放在风险上",
+      "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+      "note": "2026-12-01 01:30 北京时间 · GitHub Blog"
     },
     {
-      "name": "Claude Code 验证流程",
-      "url": "https://aihot.news/items/jy89axg8rd82ugct5uwh5psaq",
-      "note": "2026-11-17 · Anthropic：Claude.dev"
+      "name": "Olmicro 开源小模型：研究可复现性比参数标签更有用",
+      "url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
+      "note": "2026-11-30 16:00 北京时间 · Ai2 / Allen Institute for AI"
     },
     {
-      "name": "Performance Factory",
-      "url": "https://aihot.news/items/alwgjr29158n454prl9tjmmw1",
-      "note": "2026-11-20 · OpenAI：官网动态"
-    },
-    {
-      "name": "Runway 软件工厂实践",
-      "url": "https://aihot.news/items/wnw22hxqlwsd58lzsm44psc6g",
-      "note": "2026-11-21 · Runway：News"
-    },
-    {
-      "name": "Claude Ship 测试版",
-      "url": "https://aihot.news/items/t7jlbaldqf2zcliuva1sofoks",
-      "note": "2026-11-24 · Claude：Blog"
-    },
-    {
-      "name": "Claude 智能体记忆研究",
-      "url": "https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449",
-      "note": "2026-11-07 · Anthropic：Research"
-    },
-    {
-      "name": "TokenEconomizer",
-      "url": "https://aihot.news/items/ub0r10tgaq7g5nnq01ciz9d17",
-      "note": "2026-11-17 · Microsoft Research"
-    },
-    {
-      "name": "Gemini Tool Retrieval 预览",
-      "url": "https://aihot.news/items/n3npoqbr48wu58cke5p3ox18l",
-      "note": "2026-11-20 · Google Blog：AI"
-    },
-    {
-      "name": "Skills over MCP 公测",
-      "url": "https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9",
-      "note": "2026-11-25 · Claude：Blog"
-    },
-    {
-      "name": "Claude 创作与数据工具更新",
-      "url": "https://aihot.news/items/c1fodrvts3po1pprz70weooju",
-      "note": "2026-11-11 · Claude：Blog"
-    },
-    {
-      "name": "Mac Gemini 计算机操作",
-      "url": "https://aihot.news/items/h5xjk79bhcu8vgnbrynj208uj",
-      "note": "2026-11-20 · Josh Woodward"
-    },
-    {
-      "name": "ChatGPT Space",
-      "url": "https://aihot.news/items/ekf0so0xitc52thkrxx3mwax1",
-      "note": "2026-11-21 · ChatGPT"
-    },
-    {
-      "name": "Claude Install as app",
-      "url": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx",
-      "note": "2026-11-25 · Claude：Blog"
-    },
-    {
-      "name": "Claude Code 凭据泄露报道",
-      "url": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43",
-      "note": "2026-11-11 · IT之家，转述安全研究与报道"
-    },
-    {
-      "name": "Together AI 历史事件通报",
-      "url": "https://aihot.news/items/xqe6lbb5zsjp9xbsc1o912cs0",
-      "note": "2026-11-22 · Together AI 博客"
-    },
-    {
-      "name": "Siren 安全评估",
-      "url": "https://aihot.news/items/gat7lwf755dyryyd45gvlesxz",
-      "note": "2026-11-25 · Anthropic"
-    },
-    {
-      "name": "Mistral Large 4 开放权重",
-      "url": "https://aihot.news/items/bfx52184e0ssnqgdq42o8dg36",
-      "note": "2026-11-04 · Mistral AI"
-    },
-    {
-      "name": "ERNIE-5.5-Flash-Base",
-      "url": "https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz",
-      "note": "2026-11-07 · 百度文心 ERNIE"
-    },
-    {
-      "name": "Inkling 2 Mini",
-      "url": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
-      "note": "2026-11-21 · Thinking Machines Lab：News"
-    },
-    {
-      "name": "Hy4 开放权重",
-      "url": "https://aihot.news/items/jl6m0eymz9z0kleh54c3guowx",
-      "note": "2026-11-21 · 腾讯混元"
-    },
-    {
-      "name": "企业客户访谈研究",
-      "url": "https://aihot.news/items/gj8mzwrgqlkvim6xe382a35q2",
-      "note": "2026-11-24 · Anthropic：Research"
-    },
-    {
-      "name": "算力出口管制变化报道",
-      "url": "https://aihot.news/items/x6msqkehvwzry0904un629cqg",
-      "note": "2026-11-17 · TechCrunch：AI"
-    },
-    {
-      "name": "AlphaGenome 2",
-      "url": "https://aihot.news/items/wp91dm5fgirnzvh99js3vv6j2",
-      "note": "2026-11-12 · Google DeepMind：Blog"
-    },
-    {
-      "name": "Lean 验证量子算法研究",
-      "url": "https://aihot.news/items/pjpgapf3mbvmy98cywxhwf07n",
-      "note": "2026-11-24 · Google DeepMind：Blog"
-    },
-    {
-      "name": "蛋白质设计预印本",
-      "url": "https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9",
-      "note": "2026-11-25 · OpenAI"
-    },
-    {
-      "name": "ShellBench 真实任务评测",
-      "url": "https://aihot.news/items/frmncgr2jcrvfm3t6jgabqhfh",
-      "note": "2026-11-25 · OpenClaw：Blog"
+      "name": "Mistral 多模态嵌入：让文本、图像和视频进入同一检索流程",
+      "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+      "note": "2026-11-30 20:00 北京时间 · Mistral AI：News"
     }
   ]
 };
 
 const episodeHistory = [
+  {
+    "date": "2026-12-01",
+    "title": "AI HOT 2026-12-01 日报：音频生产、多智能体审查与前沿安全",
+    "summary": "七个 AI 信号，聚焦音频分轨、Step 5、Agent 编排、代码审查、开源模型与多模态检索，附点评和试点建议。",
+    "link": "/posts/261201/",
+    "tags": [
+      "AI HOT",
+      "AI日报",
+      "Agent",
+      "音频生成"
+    ]
+  },
+  {
+  "date": "2026-11-26",
+  "title": "AI HOT 过去 24 小时：Agent 交付提速，安全与数据边界受关注",
+  "summary": "过去 24 小时精选：编码 Agent、生产迁移、算力供应、模型评测与用户数据安全，附点评和团队行动。",
+  "link": "/posts/261126/",
+  "tags": [
+    "AI HOT",
+    "AI日报",
+    "Agent",
+    "安全"
+  ]
+},
   {
   "date": "2026-11-25",
   "title": "AI HOT 2026 年 11 月报：从模型升级到工作流交付（截至 25 日）",
@@ -1270,7 +1157,7 @@ function togglePlayPause() {
     window.speechSynthesis.cancel();
     state.isPlaying = false;
     playPauseButton.textContent = '▶';
-    playBriefButton.textContent = '▶ 播放本期月报';
+    playBriefButton.textContent = '▶ 播放本期日报';
     return;
   }
 
@@ -1302,7 +1189,7 @@ function playSegment(index) {
     }
     state.isPlaying = false;
     playPauseButton.textContent = '▶';
-    playBriefButton.textContent = '▶ 播放本期月报';
+    playBriefButton.textContent = '▶ 播放本期日报';
     progressBar.style.width = '100%';
   };
   utterance.onerror = () => {
